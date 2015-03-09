@@ -9,7 +9,6 @@
 ## Setup build environment
 
    export ARCH=arm
-
    export CROSS_COMPILE=arm-linux-gnueabihf-
 
 ## Configure and make
